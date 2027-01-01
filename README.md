@@ -43,6 +43,34 @@ No declaration in this repository is a consequence of those results, and none of
 - Family 390, "Failure of weak and strong cosmic censorship in vacuum" (2026-12-30, Lean-formalized): constructs four-dimensional asymptotically flat vacuum data on which both forms of cosmic censorship fail. The declarations here rest on the Ryu-Takayanagi area law, the second law and microcanonical phase-space estimates; none of them assumes that singularities are hidden behind horizons or assumes global hyperbolicity, so the failure of cosmic censorship does not bear on any declaration in this file.
 - The manuscript's open question about how the microcanonical entropy approaches the bound once self-gravity is included is unchanged; family 390 supplies extreme vacuum-collapse scenarios for that question, cited as a preprint only.
 
+## Citation and identifier
+
+The paper of this repository is deposited on aiXiv. The links below are the ones aiXiv itself provides for that record.
+
+- Paper page (aiXiv): https://aixiv.online/abs/2701.00006
+- PDF of the deposited version: https://aixiv.online/pdf/2701.00006v2
+- LaTeX source of the deposited version: https://aixiv.online/src/2701.00006v2
+- BibTeX: https://aixiv.online/bibtex/2701.00006
+- Deposited version: v2; content hash of the deposited LaTeX source: `sha256:393c8e4283968266f3565d2bc03319ed443b1f4bfa1d03d342ab5aaf29716967`
+- Primary category: gr-qc
+
+aiXiv does not expose a DOI field for this record at the time of writing, so the identifier of the deposit is its aiXiv number; the links above are the canonical ones, and the version hash is the immutable evidence of the deposited bytes.
+
+```bibtex
+@misc{zheng2027aixiv270100006,
+  title         = {Microcanonical Entropy and Dimension: Conditional Equivalence, n--N Asymmetry, and No Universal Dimension-Only Entropy Bound},
+  author        = {Yue Zheng},
+  year          = {2027},
+  eprint        = {2701.00006},
+  archivePrefix = {aiXiv},
+  primaryClass  = {gr-qc},
+  url           = {https://aixiv.online/abs/2701.00006},
+  note          = {aiXiv:2701.00006v2, sha256:393c8e4283968266…. Code: https://github.com/Across2005/entropy-dimension-lean}
+}
+```
+
+The repository code and the deposited paper are kept in step: the scripts in `verify/` are the ones quoted in the paper, and the Lean file carries the same three-way classification (machine-checked, explicitly labelled placeholder, cited input).
+
 ## Build
 
 Toolchain: Lean 4.36.0 (see `lean-toolchain`). No Mathlib required for the skeleton.
