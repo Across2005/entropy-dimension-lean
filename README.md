@@ -10,7 +10,7 @@ This repository contains only the Lean formalization skeleton for the paper abov
 
 ## Status disclosure
 
-B (analytic, sorry with gap notes): microcanonical lemmas A-C, Propositions 1-2, contraction, crossover. C (axiom, cited): area law, second law.
+B (analytic, sorry with gap notes): microcanonical lemmas A-C, Propositions 1-2, contraction, crossover, the v17 finite-N slice remainder (B - A = -[lnGamma(N+1) - (N ln N - N)]/N, negative O(ln N/N); the earlier +0.9956 double-count is withdrawn), and the fixed-density Proposition 1 constant (S_B - S_H = -k_B ln(2 eps_f), relative difference O(1/f)). C (axiom, cited): area law, second law.
 
 - A class: self-contained Lean-core proofs (nat / definitional skeleton), machine-checked.
 - B class: `sorry` placeholders with explicit gap notes; not machine-proved.
