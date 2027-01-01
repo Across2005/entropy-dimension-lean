@@ -1,16 +1,22 @@
-== Proposition 1: constant offset and relative difference ==
+== (1) Proposition 1, symbolically ==
+   omega/Omega = f/(2*E)
+   S_B - S_H   = log((f/(2*E))**k_B)
+   at E = f eps_f: log((1/(2*eps_f))**k_B) = log((1/(2*eps_f))**k_B)
+   omega        = 1 * (f/2) E^(f/2-1) / Gamma(f/2+1)
+   exponent of E in omega = f/2 - 1 -> the density of states is increasing iff f > 2
+== (2) relative size at fixed eps_f ==
    eps_f=1 f=  10  S_B-S_H=-0.693147  |dS|/S_H=0.055604
    eps_f=1 f= 100  S_B-S_H=-0.693147  |dS|/S_H=0.004986
    eps_f=1 f=1000  S_B-S_H=-0.693147  |dS|/S_H=0.000490
    eps_f=2 f=  10  S_B-S_H=-1.386294  |dS|/S_H=0.087016
    eps_f=2 f= 100  S_B-S_H=-1.386294  |dS|/S_H=0.007982
    eps_f=2 f=1000  S_B-S_H=-1.386294  |dS|/S_H=0.000787
-== Slice inside the classical regime (L/lambda = 100, N = 10) ==
-   n=1  V/(N lambda^n)=    10.0   A= 3.802585  B= 3.594729  B-A=-0.207856  (-ln(2 pi N)/(2N)=-0.207023)
-   n=2  V/(N lambda^n)=  1000.0   A= 8.907755  B= 8.699899  B-A=-0.207856  (-ln(2 pi N)/(2N)=-0.207023)
-   n=3  V/(N lambda^n)=100000.0   A=14.012925  B=13.805069  B-A=-0.207856  (-ln(2 pi N)/(2N)=-0.207023)
-== Earlier slice (L/lambda = 10, N = 1000), reported for the record ==
-   n=1  V/(N lambda^n)=  0.0100  A=-3.105170  B=-3.109543  B-A=-0.004373   regime: OUTSIDE the classical regime
-   n=2  V/(N lambda^n)=  0.1000  A=-0.302585  B=-0.306958  B-A=-0.004373   regime: OUTSIDE the classical regime
-   n=3  V/(N lambda^n)=  1.0000  A= 2.500000  B= 2.495627  B-A=-0.004373   regime: OUTSIDE the classical regime
+== slice inside the classical regime (L/lambda = 100, N = 10) ==
+   n=1  V/(N lambda^n)=     10.0  A= 3.802585  B= 3.594729  B-A=-0.207856  (-ln(2 pi N)/(2N)=-0.207023)
+   n=2  V/(N lambda^n)=   1000.0  A= 8.907755  B= 8.699899  B-A=-0.207856  (-ln(2 pi N)/(2N)=-0.207023)
+   n=3  V/(N lambda^n)= 100000.0  A=14.012925  B=13.805069  B-A=-0.207856  (-ln(2 pi N)/(2N)=-0.207023)
+== earlier slice (L/lambda = 10, N = 1000), recorded for comparison ==
+   n=1  V/(N lambda^n)=   0.0100  A=-3.105170  B=-3.109543  B-A=-0.004373   regime: OUTSIDE the classical regime
+   n=2  V/(N lambda^n)=   0.1000  A=-0.302585  B=-0.306958  B-A=-0.004373   regime: OUTSIDE the classical regime
+   n=3  V/(N lambda^n)=   1.0000  A= 2.500000  B= 2.495627  B-A=-0.004373   regime: OUTSIDE the classical regime
 SELF-CONSISTENT exit0
