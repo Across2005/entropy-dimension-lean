@@ -16,6 +16,18 @@ B (analytic, sorry with gap notes): microcanonical lemmas A-C, Propositions 1-2,
 - B class: `sorry` placeholders with explicit gap notes; not machine-proved.
 - C / D class: `axiom` declarations for cited physical inputs and labelled conjectures; not proofs.
 
+## Relation to OpenAI's openai/math releases (checked 2027-01-01)
+
+OpenAI maintains a public collection of mathematical manuscripts and Lean formalizations produced by an unnamed internal model (the `openai/math` repository; families are listed in its `CONTENTS.md`, releases in `history.md`). OpenAI states that these are raw research data rather than polished papers, does not submit them to journals, and notes that some unformalized results may contain issues; one family was withdrawn in full on 2026-10-07 after a sign error and 14 further manuscripts were revised. Everything quoted below is therefore cited as an unrefereed preprint with its formalization status stated explicitly.
+
+No declaration in this repository is a consequence of those results, and none of them is imported here as a proof.
+
+### Items checked against this repository
+
+- Family 265, "Area laws and tensor networks for two-dimensional gapped systems" (2026-09-24): proves an entropy area law for unique ground states of finite-range Hamiltonians on square-lattice domains, and a PEPS approximation with polynomial bond dimension. No Lean formalization for this family is listed in OpenAI's formalization catalogue (`lean/docs/265.md` is absent), so the area law remains class C (`axiom area_law`) here and is not upgraded to a machine-checked input.
+- Family 390, "Failure of weak and strong cosmic censorship in vacuum" (2026-12-30, Lean-formalized): constructs four-dimensional asymptotically flat vacuum data on which both forms of cosmic censorship fail. The declarations here rest on the Ryu-Takayanagi area law, the second law and microcanonical phase-space estimates; none of them assumes that singularities are hidden behind horizons or assumes global hyperbolicity, so the failure of cosmic censorship does not bear on any declaration in this file.
+- The manuscript's open question about how the microcanonical entropy approaches the bound once self-gravity is included is unchanged; family 390 supplies extreme vacuum-collapse scenarios for that question, cited as a preprint only.
+
 ## Build
 
 Toolchain: Lean 4.36.0 (see `lean-toolchain`). No Mathlib required for the skeleton.
