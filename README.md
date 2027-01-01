@@ -8,13 +8,28 @@ Author: Yue Zheng (Civil Aviation University of China, Tianjin, China; ORCID 000
 
 This repository contains only the Lean formalization skeleton for the paper above; the manuscript itself is not included.
 
+## Repository layout
+
+- `Fop.lean` — the Lean skeleton, with every declaration classified (see below).
+- `verify/verify_fop_numeric.py` — the SymPy script that performs the paper's numerical and symbolic checks (Proposition 1 and the finite-N slice).
+- `verify/verify_fop_numeric.out` — the captured output of that script, as deposited.
+- `lean-toolchain` — the pinned toolchain (Lean 4.36.0).
+
+Run the verification from the repository root:
+
+    python verify/verify_fop_numeric.py
+
 ## Status disclosure
 
-B (analytic, sorry with gap notes): microcanonical lemmas A-C, Propositions 1-2, contraction, crossover, the v17 finite-N slice remainder (B - A = -[lnGamma(N+1) - (N ln N - N)]/N, negative O(ln N/N); the earlier +0.9956 double-count is withdrawn), and the fixed-density Proposition 1 constant (S_B - S_H = -k_B ln(2 eps_f), relative difference O(1/f)). C (axiom, cited): area law, second law.
+Every declaration in `Fop.lean` falls into exactly one of three classes.
 
-- A class: self-contained Lean-core proofs (nat / definitional skeleton), machine-checked.
-- B class: `sorry` placeholders with explicit gap notes; not machine-proved.
-- C / D class: `axiom` declarations for cited physical inputs and labelled conjectures; not proofs.
+**Machine-checked (Lean, exit code 0).** The algebraic counting on which the paper's propositions rest: the degree-of-freedom count `dof n N = n * N`, its symmetry in the spatial dimension and the particle number (`dof_symmetric`), and its positivity for a nonempty system (`dof_positive`).
+
+**Placeholders (not proved).** The continuum statements of the paper — the phase-space volume of the momentum ball, the digamma peak and the two-sided monotonicity, Proposition 1 (conditional equivalence with the constant `-k_B ln(2 eps_f)`), Proposition 2 (per-particle entropy with the classical-regime condition), the finite-N slice remainder, and the fixed-density form of Proposition 1 — are declared as `placeholder_*` with `True` statements and a gap note stating exactly what would be required. **No continuum claim of the paper is represented here as a machine proof.** Mathlib is not available for this project (statements over the reals, logarithms and the Gamma function are therefore out of scope of this file).
+
+**Cited physical inputs (axioms, not proofs).** `area_law` (Ryu–Takayanagi, PRL 96, 181602) and `second_law` (the second law).
+
+The paper's numerical results are checked by the SymPy script in `verify/`, whose output is deposited with it. The script covers Proposition 1 (the constant offset and its relative size) and the finite-N slice, including the classical-regime condition `V/(N lambda^n) >> 1`; the slice reported in the paper lies inside that regime for every dimension shown, and the script also records the earlier slice, which lies outside it.
 
 ## Relation to OpenAI's openai/math releases (checked 2027-01-01)
 
@@ -33,4 +48,3 @@ No declaration in this repository is a consequence of those results, and none of
 Toolchain: Lean 4.36.0 (see `lean-toolchain`). No Mathlib required for the skeleton.
 
     lean Fop.lean
-
