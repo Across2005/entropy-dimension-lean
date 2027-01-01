@@ -3,6 +3,7 @@
 -- Class disclosure: B (analytic, sorry with gap notes): microcanonical lemmas A-C, Propositions 1-2, contraction, crossover, v17 finite-N slice remainder, fixed-density Proposition 1 constant. C (axiom, cited): area law, second law.
 -- A = machine-proved (Lean core, nat skeleton); B = sorry with gap notes (NOT proved); C/D = axiom (NOT proved).
 -- Compiled with lean-4.36.0. Updated 2027-01-01 (v16/v17 lemmas). Manuscript text is NOT included in this repository.
+-- Relation to OpenAI openai/math releases: see README.md (checked 2027-01-01). No declaration here depends on or imports those results; the area law stays class C because the corresponding OpenAI area-law family carries no listed Lean formalization.
 theorem lemmaA_volume : True := by sorry -- gap: Euclidean ball volume (Mathlib VolumeOfBalls) + Gamma; Omega=V^N(2pi mE)^{f/2}/(N! h^f Gamma(f/2+1)).
 theorem lemmaB_peak : True := by sorry -- gap: digamma strictly increasing + trigamma>0; psi(f/2+1)=ln(pi Q) unique max.
 theorem lemmaC_mono : True := by sorry -- gap: two-sided monotonicity from lemmaB.
